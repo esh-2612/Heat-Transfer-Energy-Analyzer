@@ -1,0 +1,7 @@
+Observation Period : 10 hours
+Average Heat Transfer : 73.3 KJ
+Average Efficiency : 73.3 %
+LOW EFFICIENCY ALERT!!
+Efficiency is low at hour 3
+LOW EFFICIENCY ALERT!!
+Efficiency is low at hour 10
